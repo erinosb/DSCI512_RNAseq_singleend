@@ -54,7 +54,8 @@ $ cd ..
     * the last column is the replicate #
 
 Example of a metadata file:
-  
+
+```
 #SRR10398489.fastq		CYSL01	01_N2_ribo_1	N2	riboseq	1
 #SRR10398490.fastq		CYSL02	02_N2_ribo_2	N2	riboseq	2
 #SRR10398491.fastq		CYSL03	03_N2_ribo_3	N2	riboseq	3
@@ -67,6 +68,7 @@ Example of a metadata file:
 #SRR10398498.fastq		CYSL10	10_meg34_mRNA_1	meg34	mRNA	1
 #SRR10398499.fastq		CYSL11	11_meg34_mRNA_2	meg34	mRNA	2
 #SRR10398500.fastq		CYSL12	12_meg34_mRNA_3	meg34	mRNA	3
+```
 
 Note - You'll need to write this yourself based on the infomration you can obtain from the paper or the SRA Archive information.
 
